@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-11-26T07:48:18-05:00",
- "desde": "2026-08-28",
- "total": 19141,
+ "actualizado": "2026-11-27T08:56:44-05:00",
+ "desde": "2026-08-29",
+ "total": 19187,
  "conteo": {
-  "O": 3421,
-  "CO": 1978,
+  "O": 3433,
+  "CO": 1988,
   "C": 262,
-  "S": 5720,
-  "B": 7760
+  "S": 5718,
+  "B": 7786
  },
  "archivos": {
   "O": "obras",
@@ -17,20 +17,20 @@
   "B": "bienes"
  },
  "metodos": [
-  "Convenio",
   "Regímen Especial",
-  "Licitación Pública Abreviada",
   "Concurso Público para Consultoría",
+  "Licitación Pública Abreviada",
   "Concurso Público Abreviado",
-  "Concurso Público de Servicios",
+  "Convenio",
   "Licitación Pública",
+  "Concurso Público de Servicios",
   "Contratación Directa",
   "Subasta Inversa Electrónica",
+  "Contratación Internacional",
   "Adjudicación Simplificada",
   "Comparación de Precios",
   "Adjudicación Selectiva",
   "Licitación Pública Abreviada Homologación",
-  "Contratación Internacional",
   "Concurso Público Abreviado Homologación",
   "Procedimiento Especial de Contratación-Nueva Convocatoria por Desierto",
   "Concurso Público Abreviado Séptima DCF Ley N°32069",
