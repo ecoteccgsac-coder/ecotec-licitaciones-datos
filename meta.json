@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-05T13:30:03-05:00",
- "desde": "2026-09-06",
- "total": 19444,
+ "actualizado": "2026-12-06T12:59:16-05:00",
+ "desde": "2026-09-07",
+ "total": 19824,
  "conteo": {
-  "O": 3401,
-  "CO": 2009,
-  "C": 249,
-  "S": 5803,
-  "B": 7982
+  "O": 3454,
+  "CO": 2039,
+  "C": 261,
+  "S": 5934,
+  "B": 8136
  },
  "archivos": {
   "O": "obras",
@@ -17,20 +17,20 @@
   "B": "bienes"
  },
  "metodos": [
+  "Concurso Público de Servicios",
   "Regímen Especial",
   "Convenio",
-  "Licitación Pública Abreviada",
   "Concurso Público Abreviado",
   "Concurso Público para Consultoría",
+  "Licitación Pública Abreviada",
   "Licitación Pública",
-  "Concurso Público de Servicios",
-  "Adjudicación Simplificada",
   "Subasta Inversa Electrónica",
+  "Contratos Estandarizados",
+  "Adjudicación Simplificada",
   "Contratación Directa",
-  "Comparación de Precios",
   "Adjudicación Selectiva",
   "Contratación Internacional",
-  "Contratos Estandarizados",
+  "Comparación de Precios",
   "Concurso Público Abreviado Homologación",
   "Licitación Pública Abreviada Homologación",
   "Procedimiento Especial de Contratación",
@@ -38,7 +38,8 @@
   "Adjudicación Abreviada",
   "Procedimiento Especial de Contratación-Nueva Convocatoria por Desierto",
   "Licitación Pública Abreviada - Ley N°31589",
-  "Concurso Público Abreviado - Ley N°31589"
+  "Concurso Público Abreviado - Ley N°31589",
+  "Concurso Público Abreviado - Sexta-DCF-Ley 32394"
  ],
  "ubicaciones": {
   "AMAZONAS": [
