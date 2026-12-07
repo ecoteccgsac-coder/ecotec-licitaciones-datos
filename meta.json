@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T07:42:26-05:00",
+ "actualizado": "2026-12-07T14:15:29-05:00",
  "desde": "2026-09-08",
  "total": 19500,
  "conteo": {
@@ -17,16 +17,16 @@
   "B": "bienes"
  },
  "metodos": [
-  "Concurso Público de Servicios",
-  "Convenio",
+  "Licitación Pública",
+  "Adjudicación Simplificada",
   "Concurso Público Abreviado",
+  "Concurso Público de Servicios",
   "Licitación Pública Abreviada",
   "Concurso Público para Consultoría",
+  "Convenio",
   "Subasta Inversa Electrónica",
-  "Licitación Pública",
   "Regímen Especial",
   "Contratos Estandarizados",
-  "Adjudicación Simplificada",
   "Contratación Directa",
   "Adjudicación Selectiva",
   "Contratación Internacional",
