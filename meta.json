@@ -1,12 +1,12 @@
 {
- "actualizado": "2026-12-14T08:09:34-05:00",
+ "actualizado": "2026-12-14T13:43:47-05:00",
  "desde": "2026-09-15",
- "total": 19022,
+ "total": 19025,
  "conteo": {
-  "O": 3220,
+  "O": 3221,
   "CO": 1913,
   "C": 241,
-  "S": 5825,
+  "S": 5827,
   "B": 7823
  },
  "archivos": {
@@ -17,13 +17,13 @@
   "B": "bienes"
  },
  "metodos": [
-  "Regímen Especial",
+  "Licitación Pública",
   "Concurso Público de Servicios",
   "Licitación Pública Abreviada",
-  "Licitación Pública",
-  "Subasta Inversa Electrónica",
-  "Concurso Público Abreviado",
   "Concurso Público para Consultoría",
+  "Concurso Público Abreviado",
+  "Regímen Especial",
+  "Subasta Inversa Electrónica",
   "Convenio",
   "Contratación Directa",
   "Licitación Pública Abreviada Homologación",
