@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-17T08:57:03-05:00",
+ "actualizado": "2026-12-17T13:30:03-05:00",
  "desde": "2026-09-18",
- "total": 18667,
+ "total": 18959,
  "conteo": {
-  "O": 3089,
-  "CO": 1868,
-  "C": 249,
-  "S": 5786,
-  "B": 7675
+  "O": 3133,
+  "CO": 1890,
+  "C": 252,
+  "S": 5886,
+  "B": 7798
  },
  "archivos": {
   "O": "obras",
@@ -17,20 +17,20 @@
   "B": "bienes"
  },
  "metodos": [
-  "Licitación Pública Abreviada",
   "Convenio",
-  "Concurso Público para Consultoría",
-  "Concurso Público de Servicios",
+  "Licitación Pública Abreviada",
   "Licitación Pública",
-  "Regímen Especial",
   "Concurso Público Abreviado",
-  "Adjudicación Selectiva",
+  "Concurso Público para Consultoría",
+  "Regímen Especial",
+  "Concurso Público de Servicios",
   "Subasta Inversa Electrónica",
   "Contratación Directa",
   "Comparación de Precios",
-  "Concurso Público Abreviado Homologación",
   "Licitación Pública Abreviada Homologación",
+  "Adjudicación Selectiva",
   "Procedimiento Especial de Contratación",
+  "Concurso Público Abreviado Homologación",
   "Contratos Estandarizados",
   "Adjudicación Simplificada",
   "Contratación Internacional",
@@ -274,7 +274,8 @@
   "TACNA": [
    "CANDARAVE",
    "JORGE BASADRE",
-   "TACNA"
+   "TACNA",
+   "TARATA"
   ],
   "TUMBES": [
    "CONTRALMIRANTE VILLAR",
