@@ -1,13 +1,13 @@
 {
- "actualizado": "2026-12-30T08:43:45-05:00",
+ "actualizado": "2026-12-30T13:30:04-05:00",
  "desde": "2026-10-01",
- "total": 18059,
+ "total": 18451,
  "conteo": {
-  "O": 2797,
-  "CO": 1716,
-  "C": 260,
-  "S": 5884,
-  "B": 7402
+  "O": 2817,
+  "CO": 1742,
+  "C": 268,
+  "S": 6066,
+  "B": 7558
  },
  "archivos": {
   "O": "obras",
@@ -17,30 +17,30 @@
   "B": "bienes"
  },
  "metodos": [
-  "Concurso Público Abreviado",
+  "Concurso Público para Consultoría",
+  "Regímen Especial",
   "Licitación Pública Abreviada",
+  "Concurso Público Abreviado",
   "Concurso Público de Servicios",
   "Licitación Pública",
-  "Contratación Directa",
   "Subasta Inversa Electrónica",
-  "Concurso Público para Consultoría",
-  "Contratos Estandarizados",
+  "Licitación Pública Abreviada - Ley N°31589",
   "Comparación de Precios",
-  "Concurso Público Abreviado - Ley N°31589",
-  "Regímen Especial",
+  "Contratación Directa",
+  "Contratos Estandarizados",
   "Licitación Pública Abreviada Homologación",
+  "Concurso Público Abreviado - Ley N°31589",
+  "Convenio",
   "Concurso Público Abreviado Homologación",
   "Adjudicación Selectiva",
-  "Convenio",
   "Adjudicación para Contrato Marco",
   "Adjudicación Simplificada",
   "Contratación Internacional",
   "Procedimiento Especial de Contratación",
   "Adjudicación Abreviada",
-  "Licitación Pública Abreviada - Ley N°31589",
   "Procedimiento Especial de Contratación-Nueva Convocatoria por Desierto",
-  "Licitación Pública Abreviada - Sexta-DCF-Ley 32394",
-  "Concurso Público Abreviado - Sexta-DCF-Ley 32394"
+  "Concurso Público Abreviado - Sexta-DCF-Ley 32394",
+  "Licitación Pública Abreviada - Sexta-DCF-Ley 32394"
  ],
  "ubicaciones": {
   "AMAZONAS": [
